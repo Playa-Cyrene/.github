@@ -17,22 +17,22 @@
   
       <text x="32" y="106" class="label">Playa</text>
       <rect x="165" y="90" width="510" height="16" rx="8" fill="#21262d"/>
-      <rect x="165" y="90" width="375.93" height="16" rx="8" fill="#f97316"/>
-      <text x="700" y="106" text-anchor="end" class="value">73.7% · 1601</text>
+      <rect x="165" y="90" width="364.19" height="16" rx="8" fill="#f97316"/>
+      <text x="700" y="106" text-anchor="end" class="value">71.4% · 1601</text>
       <text x="32" y="150" class="label">LZhWi</text>
       <rect x="165" y="134" width="510" height="16" rx="8" fill="#21262d"/>
-      <rect x="165" y="134" width="66.92" height="16" rx="8" fill="#38bdf8"/>
-      <text x="700" y="150" text-anchor="end" class="value">13.1% · 285</text>
+      <rect x="165" y="134" width="65.97" height="16" rx="8" fill="#38bdf8"/>
+      <text x="700" y="150" text-anchor="end" class="value">12.9% · 290</text>
       <text x="32" y="194" class="label">Community</text>
       <rect x="165" y="178" width="510" height="16" rx="8" fill="#21262d"/>
-      <rect x="165" y="178" width="67.15" height="16" rx="8" fill="#3fb950"/>
-      <text x="700" y="194" text-anchor="end" class="value">13.2% · 286</text>
+      <rect x="165" y="178" width="79.84" height="16" rx="8" fill="#3fb950"/>
+      <text x="700" y="194" text-anchor="end" class="value">15.7% · 351</text>
       <text x="32" y="238" class="label">CyreneBot</text>
       <rect x="165" y="222" width="510" height="16" rx="8" fill="#21262d"/>
       <rect x="165" y="222" width="0.00" height="16" rx="8" fill="#8b5cf6"/>
       <text x="700" y="238" text-anchor="end" class="value">0.00% · 0</text>
 
   <line x1="32" y1="264" x2="728" y2="264" stroke="#21262d"/>
-  <text x="32" y="286" class="footer">Top community: @Unknownuserfrommars · @ahwhshen · @lll69 · @Downfallofthedownfall · @ActorF</text>
-  <text x="32" y="308" class="footer">Total: 2172 · 2026-12-25 10:35:20 UTC</text>
+  <text x="32" y="286" class="footer">Top community: @ahwhshen · @Unknownuserfrommars · @lll69 · @Downfallofthedownfall · @ActorF</text>
+  <text x="32" y="308" class="footer">Total: 2242 · 2026-12-26 10:01:14 UTC</text>
 </svg>
